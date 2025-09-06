@@ -1,4 +1,35 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# InnerMe - AI Reflection Chat App
+
+This is a React Native chat application that provides AI-powered reflection and motivation using Google's Gemini AI model.
+
+## Features
+
+- 🤖 AI-powered chat interface with personalized reflection
+- 💬 Real-time messaging with smooth UI
+- 🔒 Secure API key management
+- 📱 Cross-platform (iOS & Android)
+
+## Setup
+
+### Prerequisites
+
+- Node.js and npm/yarn
+- React Native development environment
+- Android Studio (for Android) or Xcode (for iOS)
+
+### API Key Setup
+
+1. Get your Gemini API key from [Google AI Studio](https://makersuite.google.com/app/apikey)
+2. Copy the `config.example.js` file to `config.js`:
+   ```bash
+   cp config.example.js config.js
+   ```
+3. Replace `your_api_key_here` in the `config.js` file with your actual API key:
+   ```javascript
+   export const GEMINI_API_KEY = 'your_actual_api_key_here';
+   ```
+
+**Important**: Never commit your `config.js` file to version control. It's already included in `.gitignore`.
 
 # Getting Started
 
